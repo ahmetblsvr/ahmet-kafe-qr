@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Ahmet Kafe</title>
+  <meta name="description" content="Ahmet Kafe modern QR Menü" />
+
+  <link rel="icon" href="assets/ahmet_logo.png" type="image/png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Ahmet Kafe ana sayfa">
+        <span class="brand-logo">A</span>
+        <span>Ahmet Kafe</span>
+      </a>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="darkModeBtn" type="button" aria-label="Gece modu">🌙</button>
+        <button class="icon-btn" id="mapBtn" type="button" aria-label="Konuma git">📍</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="top">
+    <div class="hero-card">
+      <div class="hero-content">
+        <div>
+          <div class="eyebrow">☕ Hoş Geldiniz</div>
+
+          <h1>Ahmet<br />Kafe</h1>
+
+          <p class="hero-text">
+            Turkuazın ferahlığıyla hazırlanan modern menümüzden kahveni, içeceğini,
+            tatlını ve yiyeceğini kolayca seç.
+          </p>
+
+          <div class="hero-buttons">
+            <button class="primary-btn" id="menuBtn" type="button">Menüyü Gör</button>
+
+            <a class="secondary-btn"
+              href="https://wa.me/905551440526?text=Merhaba%20Ahmet%20Kafe%2C%20sipari%C5%9F%20vermek%20istiyorum."
+              target="_blank" rel="noopener noreferrer">
+              WhatsApp Sipariş
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-logo" aria-label="Ahmet Kafe görsel alanı">
+          <div class="hero-logo-badge">
+            <span class="big-a">A</span>
+            <div>
+              <strong>Ahmet Kafe</strong><br />
+              <small>Fresh coffee • sweet moments</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tools" id="menuStart">
+    <div class="search-row">
+      <input id="searchInput" class="search" type="text" placeholder="Menüde ara... Örn: Latte, Tiramisu, Tost" />
+    </div>
+
+    <nav class="category-nav" aria-label="Menü kategorileri">
+      <ul class="category-list" id="categoryList">
+        <li class="category-item active" data-filter="all">✨ Tümü</li>
+        <li class="category-item" data-filter="sicak-kahveler">☕ Sıcak Kahveler</li>
+        <li class="category-item" data-filter="soguk-kahveler">🧊 Soğuk Kahveler</li>
+        <li class="category-item" data-filter="icecekler">🥤 İçecekler</li>
+        <li class="category-item" data-filter="tatlilar">🍰 Tatlılar</li>
+        <li class="category-item" data-filter="yiyecekler">🥪 Yiyecekler</li>
+      </ul>
+    </nav>
+  </section>
+
+  <main class="content">
+    <section class="home-grid">
+      <div class="slider-container">
+        <div class="slide active">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80"
+            alt="Kapalı Alan" />
+          <div class="slide-caption">
+            <h3>Kapalı Alan</h3>
+            <p>Sıcak ve samimi atmosfer</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?auto=format&fit=crop&w=900&q=80"
+            alt="Açık Alan" />
+          <div class="slide-caption">
+            <h3>Açık Alan</h3>
+            <p>Ferah dış mekan keyfi</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="https://images.unsplash.com/photo-1581481615985-ba4775734a9b?auto=format&fit=crop&w=900&q=80"
+            alt="Kış Bahçesi" />
+          <div class="slide-caption">
+            <h3>Kış Bahçesi</h3>
+            <p>Doğa ile iç içe huzurlu anlar</p>
+          </div>
+        </div>
+
+        <button class="slider-btn prev-btn" id="prevBtn" type="button" aria-label="Önceki görsel">‹</button>
+        <button class="slider-btn next-btn" id="nextBtn" type="button" aria-label="Sonraki görsel">›</button>
+      </div>
+
+      <div class="info-cards">
+        <div class="info-card">
+          <span class="info-icon">📍</span>
+          <div>
+            <h4>Konum</h4>
+            <p>Merkez Mah. Lezzet Sok. No:1</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <span class="info-icon">🕒</span>
+          <div>
+            <h4>Çalışma Saatleri</h4>
+            <p>09:00 - 23:30 / Her gün</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <span class="info-icon">🛜</span>
+          <div>
+            <h4>Wi-Fi Şifresi</h4>
+            <p>ahmet202626</p>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <span class="info-icon">⭐</span>
+          <div>
+            <h4>Bugünün Önerisi</h4>
+            <p>Ice Latte + San Sebastian</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="menuContainer"></div>
+    <div id="emptyMessage" class="empty">Aradığın ürün bulunamadı.</div>
+  </main>
+
+  <button class="cart-fab" id="cartBtn" type="button" aria-label="Sepeti aç">
+    🛒 <span>Sepet</span> <strong id="cartCount">0</strong>
+  </button>
+
+  <button class="top-btn" id="topBtn" type="button" aria-label="Yukarı çık">↑</button>
+
+  <section class="location-section" id="mapSection">
+    <div class="location-card">
+      <div class="location-icon-wrapper">📍</div>
+      <div class="location-details">
+        <h2>Bizi Ziyaret Edin</h2>
+        <p>Merkez Mah. Lezzet Sok. No:1, İstanbul</p>
+      </div>
+      <a class="directions-btn" href="https://www.google.com/maps/search/?api=1&query=Merkez%20Mah.%20Lezzet%20Sok.%20No%3A1" target="_blank" rel="noopener noreferrer">
+        Yol Tarifi Al
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-box">
+      <p>© 2026 Ahmet Kafe. Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/905551440526?text=Merhaba%20Ahmet%20Kafe%2C%20sipari%C5%9F%20vermek%20istiyorum." 
+     class="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ile ulaşın">
+    <span style="font-size: 20px;">💬</span> WhatsApp
+  </a>
+
+  <div class="scroll-hint" id="scrollHint">
+    <button class="bottom-btn" type="button" aria-label="En alta git">↓</button>
+  </div>
+
+  <div class="overlay" id="productModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModalBtn" type="button">×</button>
+
+      <img class="modal-image" id="modalImage" src="" alt="">
+
+      <div class="modal-content">
+        <div class="modal-badge" id="modalBadge"></div>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+
+        <div class="modal-footer">
+          <span class="modal-price" id="modalPrice"></span>
+          <button class="primary-btn" id="modalAddBtn" type="button">
+            Sepete Ekle
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <div>
+        <h2>🛒 Sepet</h2>
+        <p>Seçtiğin ürünleri WhatsApp ile siparişe çevir.</p>
+      </div>
+      <button class="modal-close" id="closeCartBtn" type="button">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-empty" id="cartEmpty">
+      Sepetin boş. Menüden ürün ekleyebilirsin.
+    </div>
+
+    <div class="cart-summary">
+      <div class="cart-total-row">
+        <span>Toplam</span>
+        <strong id="cartTotal">0 ₺</strong>
+      </div>
+
+      <a class="checkout-btn" id="checkoutBtn" href="#" target="_blank">
+        WhatsApp ile Sipariş Ver
+      </a>
+
+      <button class="clear-cart-btn" id="clearCartBtn" type="button">
+        Sepeti Temizle
+      </button>
+    </div>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <script src="js/menu-data.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
